@@ -3,11 +3,18 @@
 **Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
 **Version:** `v2` (First version: December 12, 2026; This version: December 17, 2026; 20 pages, 3 figures)  
 **Preprint:** [Zenodo (latest version): 10.5281/zenodo.25148247](https://doi.org/10.5281/zenodo.25148247) | [Hexagon 2612.01629](https://hexagonmath.org/2612.01629)  
-**Lean 4 formalization (`v2`):** https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/v2/lean
+**Lean 4 formalization:** https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/main/lean  
+**Palomar Registry (Theorem 3.3 subset at `v2.01`):** [`PALOMAR-2026-12-20-000164`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000164&version=1)
 
 ## Abstract
 
 In 1983, Robert Kusner asked whether the maximum number of pairwise equidistant points in $d$-dimensional Manhattan space $\ell_1^d$ equals $2d$, attained by the signed standard basis vectors. Exact answers were established for $d \le 4$ by 2000 and extended to $d = 5$ and $d = 6$ in 2026, while recent work has announced superlinear counterexamples in high dimensions, highlighting the question of where the exact low-dimensional threshold lies. We give a computer-assisted proof that the maximum cardinality of an equilateral set in seven-dimensional Manhattan space is $14$. Building on coordinate clipping and weighted cut energies, our analytical framework minimizes a gap-weighted finite payment sum over binary direction words to control cross-axis cancellation without a fixed point or pointwise inequalities, and certifies all fifteen-point configurations---grouped by how many points lose length under clipping ($0$ through $14$)---via exact volume partitions and strict upper bounds below $14$. The lower bound and several analytical steps of the upper-bound argument are verified in Lean.
+
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/main/lean (checked with Lean 4, lake comparator, and nanoda). This is a partial formalization (`Kusner7D`, 20 declarations, with no custom Lean axioms): 19 unconditional declarations—including the Theorem 1.1 lower bound $e(\ell_1^7) \ge 14$—plus 1 conditional upper-bound reduction (`C19`) resting on the unformalized hypothesis `ExhaustiveRegimeClosure`. The upper bound $e(\ell_1^7) \le 14$ (`ExhaustiveRegimeClosure` and the Tier-1/Tier-2 finite verification packages) is not proved in Lean. Separately, Palomar registry entry [`PALOMAR-2026-12-20-000164`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000164&version=1) covers only the narrower Theorem 3.3 subset at tag [`v2.01`](https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/v2.01). See [`lean/README.md`](lean/README.md) and [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md) for the exact scope.
+
+Theorem numbers as in version 2 of the paper.
 
 ## Portable Verification Package (Tier 1)
 
