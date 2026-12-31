@@ -1,3 +1,19 @@
+<!-- LIVE-LINKS-START -->
+**Checked by two separate proof checkers: Lean 4 and nanoda. Statements compared with Comparator.**
+
+**Partial formalization of version 3 (`Kusner7D`, 20 declarations, zero custom Lean axioms):** 19 unconditional declarations—including the Theorem 1.1 lower bound e(ℓ₁⁷) ≥ 14—plus 1 conditional upper-bound reduction (`C19`) resting on the unformalized hypothesis `ExhaustiveRegimeClosure`. The upper bound e(ℓ₁⁷) ≤ 14 (`ExhaustiveRegimeClosure` and the Tier-1/Tier-2 finite verification packages) is not proved in Lean. Separately, Palomar registry entry [PALOMAR-2026-12-20-000164](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000164&version=1) (registered 2026-12-20) covers only the 1-theorem subset `DimensionFreePayment.dimension_free_path_payment` (Theorem 3.3(a)–(c)) at the separate tag [v2.01](https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/v2.01), not the 20-declaration package here.
+
+| Check | What it tells the reader | Result |
+| --- | --- | --- |
+| Lean 4 | Lean's kernel checked all 20 declarations in `Kusner7D` | passed |
+| nanoda | an independent proof checker verified the exported proofs of the 20 declarations | passed |
+| Comparator | the 20 proved declarations match their stated Lean declarations in `Challenge.lean` | passed |
+
+Theorem numbers as in version 3 of the paper. The paper's link is on the [front page of this repository](https://github.com/david44hello/paper_kusner-7d-manhattan-14).
+
+Blog & proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_kusner-7d-manhattan-14/
+<!-- LIVE-LINKS-END -->
+
 <!-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE. -->
 # Kusner7D — Lean 4 Formalization
 
